@@ -1,0 +1,19 @@
+{
+  "id": "grafana",
+  "name": "Grafana",
+  "version": "1.0.0",
+  "description": "Your own Grafana. You enter the address of your installation when you add it.",
+  "author": "Grafana Labs",
+  "homepage": "https://grafana.com",
+  "type": "service-pack",
+  "services": [
+    {
+      "type": "grafana",
+      "name": "Grafana",
+      "urlPrompt": true,
+      "icon": "📊",
+      "color": "#f46800"
+    }
+  ],
+  "icon": "https://www.google.com/s2/favicons?sz=64&domain=grafana.com"
+}

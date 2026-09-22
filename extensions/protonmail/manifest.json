@@ -1,0 +1,19 @@
+{
+  "id": "protonmail",
+  "name": "Proton Mail",
+  "version": "1.0.0",
+  "description": "Proton Mail encrypted mailbox. Adds Proton Mail as a service.",
+  "author": "Proton AG",
+  "homepage": "https://proton.me/mail",
+  "type": "service-pack",
+  "services": [
+    {
+      "type": "protonmail",
+      "name": "Proton Mail",
+      "url": "https://mail.proton.me",
+      "icon": "✉️",
+      "color": "#6d4aff"
+    }
+  ],
+  "icon": "https://www.google.com/s2/favicons?sz=64&domain=proton.me"
+}

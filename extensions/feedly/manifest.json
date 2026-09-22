@@ -1,0 +1,19 @@
+{
+  "id": "feedly",
+  "name": "Feedly",
+  "version": "1.0.0",
+  "description": "Feedly news reader. Adds Feedly as a service.",
+  "author": "Feedly Inc.",
+  "homepage": "https://feedly.com",
+  "type": "service-pack",
+  "services": [
+    {
+      "type": "feedly",
+      "name": "Feedly",
+      "url": "https://feedly.com/i/latest",
+      "icon": "📰",
+      "color": "#2bb24c"
+    }
+  ],
+  "icon": "https://www.google.com/s2/favicons?sz=64&domain=feedly.com"
+}

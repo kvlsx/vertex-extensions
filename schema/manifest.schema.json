@@ -46,8 +46,7 @@
         "type": "object",
         "required": [
           "type",
-          "name",
-          "url"
+          "name"
         ],
         "properties": {
           "type": {
@@ -67,8 +66,34 @@
           "color": {
             "type": "string",
             "pattern": "^#[0-9a-fA-F]{3,8}$"
+          },
+          "urlPrompt": {
+            "type": "boolean",
+            "description": "Self-hosted: the app asks for the base address at install time."
+          },
+          "path": {
+            "type": "string",
+            "pattern": "^/",
+            "description": "Sub-path appended to the address the user entered."
+          },
+          "realtime": {
+            "type": "boolean",
+            "description": "Keep this service running unthrottled in the background (calls)."
           }
-        }
+        },
+        "description": "A service either carries a fixed url, or sets urlPrompt so the user supplies the address of their own installation.",
+        "anyOf": [
+          {
+            "required": [
+              "url"
+            ]
+          },
+          {
+            "required": [
+              "urlPrompt"
+            ]
+          }
+        ]
       }
     },
     "engine": {

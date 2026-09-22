@@ -66,7 +66,12 @@ for (const e of reg.extensions) {
     if (m.type === 'service-pack') {
         if (!Array.isArray(m.services) || m.services.length === 0) { bad(`${e.id}: no services`); }
         for (const s of m.services || []) {
-            if (!isSafeUrl(s.url)) { bad(`${e.id}: unsafe service url ${s.url}`); }
+            // Selbst gehostete Dienste bringen keine Adresse mit - sie tragen
+            // urlPrompt, und der Nutzer gibt seine eigene bei der Installation ein.
+            if (s.urlPrompt) {
+                if (s.url) { bad(`${e.id}: urlPrompt service must not carry a url`); }
+                if (s.path && !s.path.startsWith('/')) { bad(`${e.id}: path must start with / (${s.path})`); }
+            } else if (!isSafeUrl(s.url)) { bad(`${e.id}: unsafe service url ${s.url}`); }
             if (!/^[a-z0-9-]+$/.test(s.type)) { bad(`${e.id}: bad service type ${s.type}`); }
             if (s.color && !/^#[0-9a-fA-F]{3,8}$/.test(s.color)) { bad(`${e.id}: bad color ${s.color}`); }
         }

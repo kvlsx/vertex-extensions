@@ -1,0 +1,19 @@
+{
+  "id": "nextcloud",
+  "name": "Nextcloud",
+  "version": "1.0.0",
+  "description": "Your own Nextcloud. You enter the address of your installation when you add it.",
+  "author": "Nextcloud GmbH",
+  "homepage": "https://nextcloud.com",
+  "type": "service-pack",
+  "services": [
+    {
+      "type": "nextcloud",
+      "name": "Nextcloud",
+      "urlPrompt": true,
+      "icon": "☁️",
+      "color": "#0082c9"
+    }
+  ],
+  "icon": "https://www.google.com/s2/favicons?sz=64&domain=nextcloud.com"
+}

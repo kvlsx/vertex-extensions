@@ -1,0 +1,19 @@
+{
+  "id": "netlify",
+  "name": "Netlify",
+  "version": "1.0.0",
+  "description": "Netlify deployments. Adds Netlify as a service.",
+  "author": "Netlify",
+  "homepage": "https://netlify.com",
+  "type": "service-pack",
+  "services": [
+    {
+      "type": "netlify",
+      "name": "Netlify",
+      "url": "https://app.netlify.com",
+      "icon": "🌐",
+      "color": "#00c7b7"
+    }
+  ],
+  "icon": "https://www.google.com/s2/favicons?sz=64&domain=netlify.com"
+}

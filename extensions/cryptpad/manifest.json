@@ -1,0 +1,19 @@
+{
+  "id": "cryptpad",
+  "name": "CryptPad",
+  "version": "1.0.0",
+  "description": "CryptPad encrypted documents. Adds CryptPad as a service.",
+  "author": "XWiki SAS",
+  "homepage": "https://cryptpad.org",
+  "type": "service-pack",
+  "services": [
+    {
+      "type": "cryptpad",
+      "name": "CryptPad",
+      "url": "https://cryptpad.fr",
+      "icon": "🔏",
+      "color": "#0087ff"
+    }
+  ],
+  "icon": "https://www.google.com/s2/favicons?sz=64&domain=cryptpad.fr"
+}

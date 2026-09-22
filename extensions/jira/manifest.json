@@ -1,0 +1,19 @@
+{
+  "id": "jira",
+  "name": "Jira",
+  "version": "1.0.0",
+  "description": "Your Jira site, cloud or self-managed. You enter the address of your installation when you add it.",
+  "author": "Atlassian",
+  "homepage": "https://atlassian.com/software/jira",
+  "type": "service-pack",
+  "services": [
+    {
+      "type": "jira",
+      "name": "Jira",
+      "urlPrompt": true,
+      "icon": "🧭",
+      "color": "#0052cc"
+    }
+  ],
+  "icon": "https://www.google.com/s2/favicons?sz=64&domain=atlassian.com"
+}

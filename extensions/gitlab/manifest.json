@@ -1,0 +1,19 @@
+{
+  "id": "gitlab",
+  "name": "GitLab",
+  "version": "1.0.0",
+  "description": "GitLab repositories and pipelines. Adds GitLab as a service.",
+  "author": "GitLab Inc.",
+  "homepage": "https://gitlab.com",
+  "type": "service-pack",
+  "services": [
+    {
+      "type": "gitlab",
+      "name": "GitLab",
+      "url": "https://gitlab.com",
+      "icon": "🦊",
+      "color": "#fc6d26"
+    }
+  ],
+  "icon": "https://www.google.com/s2/favicons?sz=64&domain=gitlab.com"
+}

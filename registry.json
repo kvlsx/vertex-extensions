@@ -6,8 +6,8 @@
     {
       "id": "ublock-origin",
       "name": "uBlock Origin",
-      "version": "1.1.0",
-      "description": "Efficient content blocker: ads, trackers and annoyances (default uBlock Origin filter set).",
+      "version": "1.2.0",
+      "description": "Efficient content blocker. Blocks ads, trackers and annoyances using the uBlock Origin filter set (uAssets, EasyList, EasyPrivacy, Peter Lowe), AdGuard tracking protection, the URLhaus malware list and social/annoyance filters.",
       "author": "Raymond Hill (gorhill) & uAssets",
       "type": "adblocker",
       "manifest": "extensions/ublock-origin/manifest.json",
@@ -232,6 +232,478 @@
       "type": "service-pack",
       "manifest": "extensions/quillbot/manifest.json",
       "icon": "https://www.google.com/s2/favicons?sz=64&domain=quillbot.com"
+    },
+    {
+      "id": "protonmail",
+      "name": "Proton Mail",
+      "version": "1.0.0",
+      "description": "Proton Mail encrypted mailbox.",
+      "author": "Proton AG",
+      "type": "service-pack",
+      "manifest": "extensions/protonmail/manifest.json",
+      "icon": "https://www.google.com/s2/favicons?sz=64&domain=proton.me"
+    },
+    {
+      "id": "tuta",
+      "name": "Tuta Mail",
+      "version": "1.0.0",
+      "description": "Tuta encrypted mailbox.",
+      "author": "Tutao GmbH",
+      "type": "service-pack",
+      "manifest": "extensions/tuta/manifest.json",
+      "icon": "https://www.google.com/s2/favicons?sz=64&domain=tuta.com"
+    },
+    {
+      "id": "gmail",
+      "name": "Gmail",
+      "version": "1.0.0",
+      "description": "Gmail mailbox.",
+      "author": "Google",
+      "type": "service-pack",
+      "manifest": "extensions/gmail/manifest.json",
+      "icon": "https://www.google.com/s2/favicons?sz=64&domain=mail.google.com"
+    },
+    {
+      "id": "outlook",
+      "name": "Outlook",
+      "version": "1.0.0",
+      "description": "Outlook mailbox.",
+      "author": "Microsoft",
+      "type": "service-pack",
+      "manifest": "extensions/outlook/manifest.json",
+      "icon": "https://www.google.com/s2/favicons?sz=64&domain=outlook.com"
+    },
+    {
+      "id": "fastmail",
+      "name": "Fastmail",
+      "version": "1.0.0",
+      "description": "Fastmail mailbox.",
+      "author": "Fastmail Pty Ltd",
+      "type": "service-pack",
+      "manifest": "extensions/fastmail/manifest.json",
+      "icon": "https://www.google.com/s2/favicons?sz=64&domain=fastmail.com"
+    },
+    {
+      "id": "zoho-mail",
+      "name": "Zoho Mail",
+      "version": "1.0.0",
+      "description": "Zoho Mail mailbox.",
+      "author": "Zoho Corporation",
+      "type": "service-pack",
+      "manifest": "extensions/zoho-mail/manifest.json",
+      "icon": "https://www.google.com/s2/favicons?sz=64&domain=zoho.com"
+    },
+    {
+      "id": "notion",
+      "name": "Notion",
+      "version": "1.0.0",
+      "description": "Notion notes and databases.",
+      "author": "Notion Labs",
+      "type": "service-pack",
+      "manifest": "extensions/notion/manifest.json",
+      "icon": "https://www.google.com/s2/favicons?sz=64&domain=notion.so"
+    },
+    {
+      "id": "standard-notes",
+      "name": "Standard Notes",
+      "version": "1.0.0",
+      "description": "Standard Notes encrypted notes.",
+      "author": "Standard Notes",
+      "type": "service-pack",
+      "manifest": "extensions/standard-notes/manifest.json",
+      "icon": "https://www.google.com/s2/favicons?sz=64&domain=standardnotes.com"
+    },
+    {
+      "id": "google-calendar",
+      "name": "Google Calendar",
+      "version": "1.0.0",
+      "description": "Google Calendar.",
+      "author": "Google",
+      "type": "service-pack",
+      "manifest": "extensions/google-calendar/manifest.json",
+      "icon": "https://www.google.com/s2/favicons?sz=64&domain=calendar.google.com"
+    },
+    {
+      "id": "todoist",
+      "name": "Todoist",
+      "version": "1.0.0",
+      "description": "Todoist task lists.",
+      "author": "Doist",
+      "type": "service-pack",
+      "manifest": "extensions/todoist/manifest.json",
+      "icon": "https://www.google.com/s2/favicons?sz=64&domain=todoist.com"
+    },
+    {
+      "id": "trello",
+      "name": "Trello",
+      "version": "1.0.0",
+      "description": "Trello boards.",
+      "author": "Atlassian",
+      "type": "service-pack",
+      "manifest": "extensions/trello/manifest.json",
+      "icon": "https://www.google.com/s2/favicons?sz=64&domain=trello.com"
+    },
+    {
+      "id": "github",
+      "name": "GitHub",
+      "version": "1.0.0",
+      "description": "GitHub repositories, issues and notifications.",
+      "author": "GitHub Inc.",
+      "type": "service-pack",
+      "manifest": "extensions/github/manifest.json",
+      "icon": "https://www.google.com/s2/favicons?sz=64&domain=github.com"
+    },
+    {
+      "id": "gitlab",
+      "name": "GitLab",
+      "version": "1.0.0",
+      "description": "GitLab repositories and pipelines.",
+      "author": "GitLab Inc.",
+      "type": "service-pack",
+      "manifest": "extensions/gitlab/manifest.json",
+      "icon": "https://www.google.com/s2/favicons?sz=64&domain=gitlab.com"
+    },
+    {
+      "id": "codeberg",
+      "name": "Codeberg",
+      "version": "1.0.0",
+      "description": "Codeberg repositories.",
+      "author": "Codeberg e.V.",
+      "type": "service-pack",
+      "manifest": "extensions/codeberg/manifest.json",
+      "icon": "https://www.google.com/s2/favicons?sz=64&domain=codeberg.org"
+    },
+    {
+      "id": "sentry",
+      "name": "Sentry",
+      "version": "1.0.0",
+      "description": "Sentry error monitoring.",
+      "author": "Functional Software",
+      "type": "service-pack",
+      "manifest": "extensions/sentry/manifest.json",
+      "icon": "https://www.google.com/s2/favicons?sz=64&domain=sentry.io"
+    },
+    {
+      "id": "vercel",
+      "name": "Vercel",
+      "version": "1.0.0",
+      "description": "Vercel deployments.",
+      "author": "Vercel Inc.",
+      "type": "service-pack",
+      "manifest": "extensions/vercel/manifest.json",
+      "icon": "https://www.google.com/s2/favicons?sz=64&domain=vercel.com"
+    },
+    {
+      "id": "netlify",
+      "name": "Netlify",
+      "version": "1.0.0",
+      "description": "Netlify deployments.",
+      "author": "Netlify",
+      "type": "service-pack",
+      "manifest": "extensions/netlify/manifest.json",
+      "icon": "https://www.google.com/s2/favicons?sz=64&domain=netlify.com"
+    },
+    {
+      "id": "cloudflare",
+      "name": "Cloudflare",
+      "version": "1.0.0",
+      "description": "Cloudflare dashboard.",
+      "author": "Cloudflare Inc.",
+      "type": "service-pack",
+      "manifest": "extensions/cloudflare/manifest.json",
+      "icon": "https://www.google.com/s2/favicons?sz=64&domain=cloudflare.com"
+    },
+    {
+      "id": "excalidraw",
+      "name": "Excalidraw",
+      "version": "1.0.0",
+      "description": "Excalidraw sketching, no account needed.",
+      "author": "Excalidraw",
+      "type": "service-pack",
+      "manifest": "extensions/excalidraw/manifest.json",
+      "icon": "https://www.google.com/s2/favicons?sz=64&domain=excalidraw.com"
+    },
+    {
+      "id": "tldraw",
+      "name": "tldraw",
+      "version": "1.0.0",
+      "description": "tldraw whiteboard.",
+      "author": "tldraw",
+      "type": "service-pack",
+      "manifest": "extensions/tldraw/manifest.json",
+      "icon": "https://www.google.com/s2/favicons?sz=64&domain=tldraw.com"
+    },
+    {
+      "id": "penpot",
+      "name": "Penpot",
+      "version": "1.0.0",
+      "description": "Penpot open-source design tool.",
+      "author": "Kaleidos",
+      "type": "service-pack",
+      "manifest": "extensions/penpot/manifest.json",
+      "icon": "https://www.google.com/s2/favicons?sz=64&domain=penpot.app"
+    },
+    {
+      "id": "photopea",
+      "name": "Photopea",
+      "version": "1.0.0",
+      "description": "Photopea image editor, no account needed.",
+      "author": "Ivan Kutskir",
+      "type": "service-pack",
+      "manifest": "extensions/photopea/manifest.json",
+      "icon": "https://www.google.com/s2/favicons?sz=64&domain=photopea.com"
+    },
+    {
+      "id": "deepl",
+      "name": "DeepL",
+      "version": "1.0.0",
+      "description": "DeepL translator.",
+      "author": "DeepL SE",
+      "type": "service-pack",
+      "manifest": "extensions/deepl/manifest.json",
+      "icon": "https://www.google.com/s2/favicons?sz=64&domain=deepl.com"
+    },
+    {
+      "id": "overleaf",
+      "name": "Overleaf",
+      "version": "1.0.0",
+      "description": "Overleaf LaTeX editor.",
+      "author": "Digital Science",
+      "type": "service-pack",
+      "manifest": "extensions/overleaf/manifest.json",
+      "icon": "https://www.google.com/s2/favicons?sz=64&domain=overleaf.com"
+    },
+    {
+      "id": "cryptpad",
+      "name": "CryptPad",
+      "version": "1.0.0",
+      "description": "CryptPad encrypted documents.",
+      "author": "XWiki SAS",
+      "type": "service-pack",
+      "manifest": "extensions/cryptpad/manifest.json",
+      "icon": "https://www.google.com/s2/favicons?sz=64&domain=cryptpad.fr"
+    },
+    {
+      "id": "mega",
+      "name": "MEGA",
+      "version": "1.0.0",
+      "description": "MEGA cloud storage.",
+      "author": "MEGA Limited",
+      "type": "service-pack",
+      "manifest": "extensions/mega/manifest.json",
+      "icon": "https://www.google.com/s2/favicons?sz=64&domain=mega.nz"
+    },
+    {
+      "id": "pcloud",
+      "name": "pCloud",
+      "version": "1.0.0",
+      "description": "pCloud cloud storage.",
+      "author": "pCloud AG",
+      "type": "service-pack",
+      "manifest": "extensions/pcloud/manifest.json",
+      "icon": "https://www.google.com/s2/favicons?sz=64&domain=pcloud.com"
+    },
+    {
+      "id": "bluesky",
+      "name": "Bluesky",
+      "version": "1.0.0",
+      "description": "Bluesky social network.",
+      "author": "Bluesky Social",
+      "type": "service-pack",
+      "manifest": "extensions/bluesky/manifest.json",
+      "icon": "https://www.google.com/s2/favicons?sz=64&domain=bsky.app"
+    },
+    {
+      "id": "reddit",
+      "name": "Reddit",
+      "version": "1.0.0",
+      "description": "Reddit.",
+      "author": "Reddit Inc.",
+      "type": "service-pack",
+      "manifest": "extensions/reddit/manifest.json",
+      "icon": "https://www.google.com/s2/favicons?sz=64&domain=reddit.com"
+    },
+    {
+      "id": "elk",
+      "name": "Elk for Mastodon",
+      "version": "1.0.0",
+      "description": "Elk, a Mastodon client that works with any instance.",
+      "author": "Elk Team",
+      "type": "service-pack",
+      "manifest": "extensions/elk/manifest.json",
+      "icon": "https://www.google.com/s2/favicons?sz=64&domain=elk.zone"
+    },
+    {
+      "id": "feedly",
+      "name": "Feedly",
+      "version": "1.0.0",
+      "description": "Feedly news reader.",
+      "author": "Feedly Inc.",
+      "type": "service-pack",
+      "manifest": "extensions/feedly/manifest.json",
+      "icon": "https://www.google.com/s2/favicons?sz=64&domain=feedly.com"
+    },
+    {
+      "id": "zoom",
+      "name": "Zoom",
+      "version": "1.0.0",
+      "description": "Zoom web client for meetings.",
+      "author": "Zoom",
+      "type": "service-pack",
+      "manifest": "extensions/zoom/manifest.json",
+      "icon": "https://www.google.com/s2/favicons?sz=64&domain=zoom.us"
+    },
+    {
+      "id": "google-meet",
+      "name": "Google Meet",
+      "version": "1.0.0",
+      "description": "Google Meet video calls.",
+      "author": "Google",
+      "type": "service-pack",
+      "manifest": "extensions/google-meet/manifest.json",
+      "icon": "https://www.google.com/s2/favicons?sz=64&domain=meet.google.com"
+    },
+    {
+      "id": "jitsi",
+      "name": "Jitsi Meet",
+      "version": "1.0.0",
+      "description": "Jitsi Meet open-source video conferencing.",
+      "author": "Jitsi",
+      "type": "service-pack",
+      "manifest": "extensions/jitsi/manifest.json",
+      "icon": "https://www.google.com/s2/favicons?sz=64&domain=jit.si"
+    },
+    {
+      "id": "nextcloud",
+      "name": "Nextcloud",
+      "version": "1.0.0",
+      "description": "Your own Nextcloud.",
+      "author": "Nextcloud GmbH",
+      "type": "service-pack",
+      "manifest": "extensions/nextcloud/manifest.json",
+      "needsUrl": true,
+      "icon": "https://www.google.com/s2/favicons?sz=64&domain=nextcloud.com"
+    },
+    {
+      "id": "jira",
+      "name": "Jira",
+      "version": "1.0.0",
+      "description": "Your Jira site, cloud or self-managed.",
+      "author": "Atlassian",
+      "type": "service-pack",
+      "manifest": "extensions/jira/manifest.json",
+      "needsUrl": true,
+      "icon": "https://www.google.com/s2/favicons?sz=64&domain=atlassian.com"
+    },
+    {
+      "id": "confluence",
+      "name": "Confluence",
+      "version": "1.0.0",
+      "description": "Your Confluence site.",
+      "author": "Atlassian",
+      "type": "service-pack",
+      "manifest": "extensions/confluence/manifest.json",
+      "needsUrl": true,
+      "icon": "https://www.google.com/s2/favicons?sz=64&domain=atlassian.com"
+    },
+    {
+      "id": "grafana",
+      "name": "Grafana",
+      "version": "1.0.0",
+      "description": "Your own Grafana.",
+      "author": "Grafana Labs",
+      "type": "service-pack",
+      "manifest": "extensions/grafana/manifest.json",
+      "needsUrl": true,
+      "icon": "https://www.google.com/s2/favicons?sz=64&domain=grafana.com"
+    },
+    {
+      "id": "vaultwarden",
+      "name": "Vaultwarden",
+      "version": "1.0.0",
+      "description": "Your own Vaultwarden or Bitwarden server.",
+      "author": "Vaultwarden",
+      "type": "service-pack",
+      "manifest": "extensions/vaultwarden/manifest.json",
+      "needsUrl": true,
+      "icon": "https://www.google.com/s2/favicons?sz=64&domain=bitwarden.com"
+    },
+    {
+      "id": "home-assistant",
+      "name": "Home Assistant",
+      "version": "1.0.0",
+      "description": "Your own Home Assistant.",
+      "author": "Home Assistant",
+      "type": "service-pack",
+      "manifest": "extensions/home-assistant/manifest.json",
+      "needsUrl": true,
+      "icon": "https://www.google.com/s2/favicons?sz=64&domain=home-assistant.io"
+    },
+    {
+      "id": "freshrss",
+      "name": "FreshRSS",
+      "version": "1.0.0",
+      "description": "Your own FreshRSS reader.",
+      "author": "FreshRSS",
+      "type": "service-pack",
+      "manifest": "extensions/freshrss/manifest.json",
+      "needsUrl": true,
+      "icon": "https://www.google.com/s2/favicons?sz=64&domain=freshrss.org"
+    },
+    {
+      "id": "forgejo",
+      "name": "Forgejo",
+      "version": "1.0.0",
+      "description": "Your own Forgejo or Gitea.",
+      "author": "Forgejo",
+      "type": "service-pack",
+      "manifest": "extensions/forgejo/manifest.json",
+      "needsUrl": true,
+      "icon": "https://www.google.com/s2/favicons?sz=64&domain=forgejo.org"
+    },
+    {
+      "id": "mattermost",
+      "name": "Mattermost",
+      "version": "1.0.0",
+      "description": "Your own Mattermost.",
+      "author": "Mattermost Inc.",
+      "type": "service-pack",
+      "manifest": "extensions/mattermost/manifest.json",
+      "needsUrl": true,
+      "icon": "https://www.google.com/s2/favicons?sz=64&domain=mattermost.com"
+    },
+    {
+      "id": "rocketchat",
+      "name": "Rocket.Chat",
+      "version": "1.0.0",
+      "description": "Your own Rocket.Chat.",
+      "author": "Rocket.Chat",
+      "type": "service-pack",
+      "manifest": "extensions/rocketchat/manifest.json",
+      "needsUrl": true,
+      "icon": "https://www.google.com/s2/favicons?sz=64&domain=rocket.chat"
+    },
+    {
+      "id": "immich",
+      "name": "Immich",
+      "version": "1.0.0",
+      "description": "Your own Immich photo library.",
+      "author": "Immich",
+      "type": "service-pack",
+      "manifest": "extensions/immich/manifest.json",
+      "needsUrl": true,
+      "icon": "https://www.google.com/s2/favicons?sz=64&domain=immich.app"
+    },
+    {
+      "id": "paperless",
+      "name": "Paperless-ngx",
+      "version": "1.0.0",
+      "description": "Your own Paperless-ngx archive.",
+      "author": "Paperless-ngx",
+      "type": "service-pack",
+      "manifest": "extensions/paperless/manifest.json",
+      "needsUrl": true,
+      "icon": "https://www.google.com/s2/favicons?sz=64&domain=paperless-ngx.com"
     }
   ]
 }

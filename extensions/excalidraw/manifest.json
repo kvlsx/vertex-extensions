@@ -1,0 +1,19 @@
+{
+  "id": "excalidraw",
+  "name": "Excalidraw",
+  "version": "1.0.0",
+  "description": "Excalidraw sketching, no account needed. Adds Excalidraw as a service.",
+  "author": "Excalidraw",
+  "homepage": "https://excalidraw.com",
+  "type": "service-pack",
+  "services": [
+    {
+      "type": "excalidraw",
+      "name": "Excalidraw",
+      "url": "https://excalidraw.com",
+      "icon": "✏️",
+      "color": "#6965db"
+    }
+  ],
+  "icon": "https://www.google.com/s2/favicons?sz=64&domain=excalidraw.com"
+}

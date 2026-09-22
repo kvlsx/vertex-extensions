@@ -1,0 +1,19 @@
+{
+  "id": "github",
+  "name": "GitHub",
+  "version": "1.0.0",
+  "description": "GitHub repositories, issues and notifications. Adds GitHub as a service.",
+  "author": "GitHub Inc.",
+  "homepage": "https://github.com",
+  "type": "service-pack",
+  "services": [
+    {
+      "type": "github",
+      "name": "GitHub",
+      "url": "https://github.com",
+      "icon": "🐙",
+      "color": "#24292f"
+    }
+  ],
+  "icon": "https://www.google.com/s2/favicons?sz=64&domain=github.com"
+}

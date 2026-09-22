@@ -1,0 +1,19 @@
+{
+  "id": "tuta",
+  "name": "Tuta Mail",
+  "version": "1.0.0",
+  "description": "Tuta encrypted mailbox. Adds Tuta Mail as a service.",
+  "author": "Tutao GmbH",
+  "homepage": "https://tuta.com",
+  "type": "service-pack",
+  "services": [
+    {
+      "type": "tuta",
+      "name": "Tuta Mail",
+      "url": "https://app.tuta.com",
+      "icon": "🔐",
+      "color": "#850122"
+    }
+  ],
+  "icon": "https://www.google.com/s2/favicons?sz=64&domain=tuta.com"
+}

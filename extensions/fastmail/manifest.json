@@ -1,0 +1,19 @@
+{
+  "id": "fastmail",
+  "name": "Fastmail",
+  "version": "1.0.0",
+  "description": "Fastmail mailbox. Adds Fastmail as a service.",
+  "author": "Fastmail Pty Ltd",
+  "homepage": "https://fastmail.com",
+  "type": "service-pack",
+  "services": [
+    {
+      "type": "fastmail",
+      "name": "Fastmail",
+      "url": "https://app.fastmail.com",
+      "icon": "📬",
+      "color": "#0067b9"
+    }
+  ],
+  "icon": "https://www.google.com/s2/favicons?sz=64&domain=fastmail.com"
+}

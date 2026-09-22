@@ -1,0 +1,19 @@
+{
+  "id": "elk",
+  "name": "Elk for Mastodon",
+  "version": "1.0.0",
+  "description": "Elk, a Mastodon client that works with any instance. Adds Elk for Mastodon as a service.",
+  "author": "Elk Team",
+  "homepage": "https://elk.zone",
+  "type": "service-pack",
+  "services": [
+    {
+      "type": "elk",
+      "name": "Elk for Mastodon",
+      "url": "https://elk.zone",
+      "icon": "🐘",
+      "color": "#6364ff"
+    }
+  ],
+  "icon": "https://www.google.com/s2/favicons?sz=64&domain=elk.zone"
+}

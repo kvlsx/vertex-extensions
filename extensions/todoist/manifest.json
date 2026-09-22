@@ -1,0 +1,19 @@
+{
+  "id": "todoist",
+  "name": "Todoist",
+  "version": "1.0.0",
+  "description": "Todoist task lists. Adds Todoist as a service.",
+  "author": "Doist",
+  "homepage": "https://todoist.com",
+  "type": "service-pack",
+  "services": [
+    {
+      "type": "todoist",
+      "name": "Todoist",
+      "url": "https://app.todoist.com/app",
+      "icon": "☑️",
+      "color": "#e44332"
+    }
+  ],
+  "icon": "https://www.google.com/s2/favicons?sz=64&domain=todoist.com"
+}

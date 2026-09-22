@@ -1,0 +1,19 @@
+{
+  "id": "standard-notes",
+  "name": "Standard Notes",
+  "version": "1.0.0",
+  "description": "Standard Notes encrypted notes. Adds Standard Notes as a service.",
+  "author": "Standard Notes",
+  "homepage": "https://standardnotes.com",
+  "type": "service-pack",
+  "services": [
+    {
+      "type": "standardnotes",
+      "name": "Standard Notes",
+      "url": "https://app.standardnotes.com",
+      "icon": "🗒️",
+      "color": "#086dd6"
+    }
+  ],
+  "icon": "https://www.google.com/s2/favicons?sz=64&domain=standardnotes.com"
+}

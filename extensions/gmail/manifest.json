@@ -1,0 +1,19 @@
+{
+  "id": "gmail",
+  "name": "Gmail",
+  "version": "1.0.0",
+  "description": "Gmail mailbox. Adds Gmail as a service.",
+  "author": "Google",
+  "homepage": "https://mail.google.com",
+  "type": "service-pack",
+  "services": [
+    {
+      "type": "gmail",
+      "name": "Gmail",
+      "url": "https://mail.google.com",
+      "icon": "📧",
+      "color": "#ea4335"
+    }
+  ],
+  "icon": "https://www.google.com/s2/favicons?sz=64&domain=mail.google.com"
+}

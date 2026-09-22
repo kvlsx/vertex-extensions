@@ -1,0 +1,19 @@
+{
+  "id": "forgejo",
+  "name": "Forgejo",
+  "version": "1.0.0",
+  "description": "Your own Forgejo or Gitea. You enter the address of your installation when you add it.",
+  "author": "Forgejo",
+  "homepage": "https://forgejo.org",
+  "type": "service-pack",
+  "services": [
+    {
+      "type": "forgejo",
+      "name": "Forgejo",
+      "urlPrompt": true,
+      "icon": "🌱",
+      "color": "#fb923c"
+    }
+  ],
+  "icon": "https://www.google.com/s2/favicons?sz=64&domain=forgejo.org"
+}

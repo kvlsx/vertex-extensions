@@ -1,0 +1,19 @@
+{
+  "id": "tldraw",
+  "name": "tldraw",
+  "version": "1.0.0",
+  "description": "tldraw whiteboard. Adds tldraw as a service.",
+  "author": "tldraw",
+  "homepage": "https://tldraw.com",
+  "type": "service-pack",
+  "services": [
+    {
+      "type": "tldraw",
+      "name": "tldraw",
+      "url": "https://www.tldraw.com",
+      "icon": "🖍️",
+      "color": "#2f80ed"
+    }
+  ],
+  "icon": "https://www.google.com/s2/favicons?sz=64&domain=tldraw.com"
+}

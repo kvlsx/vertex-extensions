@@ -1,0 +1,19 @@
+{
+  "id": "immich",
+  "name": "Immich",
+  "version": "1.0.0",
+  "description": "Your own Immich photo library. You enter the address of your installation when you add it.",
+  "author": "Immich",
+  "homepage": "https://immich.app",
+  "type": "service-pack",
+  "services": [
+    {
+      "type": "immich",
+      "name": "Immich",
+      "urlPrompt": true,
+      "icon": "🖼️",
+      "color": "#4250af"
+    }
+  ],
+  "icon": "https://www.google.com/s2/favicons?sz=64&domain=immich.app"
+}

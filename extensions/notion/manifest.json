@@ -1,0 +1,19 @@
+{
+  "id": "notion",
+  "name": "Notion",
+  "version": "1.0.0",
+  "description": "Notion notes and databases. Adds Notion as a service.",
+  "author": "Notion Labs",
+  "homepage": "https://notion.so",
+  "type": "service-pack",
+  "services": [
+    {
+      "type": "notion",
+      "name": "Notion",
+      "url": "https://www.notion.so",
+      "icon": "📓",
+      "color": "#101010"
+    }
+  ],
+  "icon": "https://www.google.com/s2/favicons?sz=64&domain=notion.so"
+}

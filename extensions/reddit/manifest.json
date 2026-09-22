@@ -1,0 +1,19 @@
+{
+  "id": "reddit",
+  "name": "Reddit",
+  "version": "1.0.0",
+  "description": "Reddit. Adds Reddit as a service.",
+  "author": "Reddit Inc.",
+  "homepage": "https://reddit.com",
+  "type": "service-pack",
+  "services": [
+    {
+      "type": "reddit",
+      "name": "Reddit",
+      "url": "https://www.reddit.com",
+      "icon": "👽",
+      "color": "#ff4500"
+    }
+  ],
+  "icon": "https://www.google.com/s2/favicons?sz=64&domain=reddit.com"
+}

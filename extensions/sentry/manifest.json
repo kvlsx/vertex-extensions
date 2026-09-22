@@ -1,0 +1,19 @@
+{
+  "id": "sentry",
+  "name": "Sentry",
+  "version": "1.0.0",
+  "description": "Sentry error monitoring. Adds Sentry as a service.",
+  "author": "Functional Software",
+  "homepage": "https://sentry.io",
+  "type": "service-pack",
+  "services": [
+    {
+      "type": "sentry",
+      "name": "Sentry",
+      "url": "https://sentry.io",
+      "icon": "🛡️",
+      "color": "#362d59"
+    }
+  ],
+  "icon": "https://www.google.com/s2/favicons?sz=64&domain=sentry.io"
+}
