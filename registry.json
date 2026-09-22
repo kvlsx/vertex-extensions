@@ -356,7 +356,7 @@
     {
       "id": "gitlab",
       "name": "GitLab",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "description": "GitLab repositories and pipelines.",
       "author": "GitLab Inc.",
       "type": "service-pack",
@@ -376,7 +376,7 @@
     {
       "id": "sentry",
       "name": "Sentry",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "description": "Sentry error monitoring.",
       "author": "Functional Software",
       "type": "service-pack",
@@ -556,7 +556,7 @@
     {
       "id": "google-meet",
       "name": "Google Meet",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "description": "Google Meet video calls.",
       "author": "Google",
       "type": "service-pack",

@@ -1,7 +1,7 @@
 {
   "id": "gitlab",
   "name": "GitLab",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "GitLab repositories and pipelines. Adds GitLab as a service.",
   "author": "GitLab Inc.",
   "homepage": "https://gitlab.com",
@@ -10,7 +10,7 @@
     {
       "type": "gitlab",
       "name": "GitLab",
-      "url": "https://gitlab.com",
+      "url": "https://gitlab.com/users/sign_in",
       "icon": "🦊",
       "color": "#fc6d26"
     }

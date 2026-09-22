@@ -1,7 +1,7 @@
 {
   "id": "sentry",
   "name": "Sentry",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Sentry error monitoring. Adds Sentry as a service.",
   "author": "Functional Software",
   "homepage": "https://sentry.io",
@@ -10,7 +10,7 @@
     {
       "type": "sentry",
       "name": "Sentry",
-      "url": "https://sentry.io",
+      "url": "https://sentry.io/auth/login/",
       "icon": "🛡️",
       "color": "#362d59"
     }
