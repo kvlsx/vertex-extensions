@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "name": "Vertex Extensions Registry",
-  "updated": "2026-07-02",
+  "updated": "2026-09-22",
   "extensions": [
     {
       "id": "ublock-origin",
@@ -24,16 +24,6 @@
       "icon": "https://www.google.com/s2/favicons?sz=64&domain=i-dont-care-about-cookies.eu"
     },
     {
-      "id": "privacy-badger",
-      "name": "Privacy Badger",
-      "version": "1.0.0",
-      "description": "Filter-list based tracker protection (Privacy Badger-style).",
-      "author": "EFF (concept) · AdGuard / EasyPrivacy",
-      "type": "adblocker",
-      "manifest": "extensions/privacy-badger/manifest.json",
-      "icon": "https://raw.githubusercontent.com/EFForg/privacybadger/master/src/icons/badger-128.png"
-    },
-    {
       "id": "bitwarden",
       "name": "Bitwarden",
       "version": "1.0.0",
@@ -42,16 +32,6 @@
       "type": "service-pack",
       "manifest": "extensions/bitwarden/manifest.json",
       "icon": "https://www.google.com/s2/favicons?sz=64&domain=bitwarden.com"
-    },
-    {
-      "id": "passbolt",
-      "name": "Passbolt",
-      "version": "1.0.0",
-      "description": "Open-source team password manager.",
-      "author": "Passbolt SA",
-      "type": "service-pack",
-      "manifest": "extensions/passbolt/manifest.json",
-      "icon": "https://www.google.com/s2/favicons?sz=64&domain=passbolt.com"
     },
     {
       "id": "google-translate",
@@ -162,36 +142,6 @@
       "type": "service-pack",
       "manifest": "extensions/dropbox/manifest.json",
       "icon": "https://www.google.com/s2/favicons?sz=64&domain=dropbox.com"
-    },
-    {
-      "id": "zoom",
-      "name": "Zoom",
-      "version": "1.0.0",
-      "description": "Zoom web client for meetings as a service.",
-      "author": "Zoom",
-      "type": "service-pack",
-      "manifest": "extensions/zoom/manifest.json",
-      "icon": "https://www.google.com/s2/favicons?sz=64&domain=zoom.us"
-    },
-    {
-      "id": "google-meet",
-      "name": "Google Meet",
-      "version": "1.0.0",
-      "description": "Google Meet video calls as a service.",
-      "author": "Google",
-      "type": "service-pack",
-      "manifest": "extensions/google-meet/manifest.json",
-      "icon": "https://www.google.com/s2/favicons?sz=64&domain=meet.google.com"
-    },
-    {
-      "id": "jitsi",
-      "name": "Jitsi Meet",
-      "version": "1.0.0",
-      "description": "Jitsi Meet open-source video conferencing as a service.",
-      "author": "Jitsi",
-      "type": "service-pack",
-      "manifest": "extensions/jitsi/manifest.json",
-      "icon": "https://www.google.com/s2/favicons?sz=64&domain=jit.si"
     },
     {
       "id": "google-keep",
