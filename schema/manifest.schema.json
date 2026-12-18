@@ -2,7 +2,7 @@
   "$schema": "http://json-schema.org/draft-07/schema#",
   "$id": "https://raw.githubusercontent.com/kvlsx/vertex-extensions/main/schema/manifest.schema.json",
   "title": "Vertex Extension Manifest",
-  "description": "Vertex plugins are data-only manifests. The app provides capabilities per 'type'; no executable code is fetched. Supported types: 'service-pack' (adds services) and 'adblocker' (activates the built-in content-blocker capability with the given filter lists).",
+  "description": "Vertex plugins are data-only manifests. The app provides capabilities per 'type'; no executable code is fetched. Supported types: 'adblocker' (activates the built-in content-blocker capability with the given filter lists), 'proxy' (routes services through a proxy the user configures) and 'service-pack' (adds services; kept readable for packs installed by older builds).",
   "type": "object",
   "required": [
     "id",

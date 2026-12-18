@@ -6,5 +6,5 @@
   "author": "FoxyProxy",
   "homepage": "https://getfoxyproxy.org",
   "type": "proxy",
-  "icon": "https://www.google.com/s2/favicons?sz=64&domain=getfoxyproxy.org"
+  "icon": "https://raw.githubusercontent.com/kvlsx/vertex-extensions/main/icons/foxyproxy.png"
 }

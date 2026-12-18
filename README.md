@@ -1,44 +1,49 @@
-# Vertex Extensions
+# Vertex Extensions (archived)
 
-Public registry of **extensions** for the [Vertex](https://github.com/kvlsx/vertex)
-desktop multi-service hub. Extensions let new services be added to Vertex without
-shipping a new app build.
+The signed extension registry for **older Vertex builds**. This repository is
+archived: nothing is published here any more, and the registry stays frozen as
+it is. Newer Vertex versions have ad blocking and the proxy built in and do not
+need it.
 
-> **Security:** extensions are **data only** — plain JSON describing services
-> (name, URL, icon, color). No executable code is fetched or run. This keeps the
-> hardened Vertex renderer safe.
+Older builds still read the registry from this repository, which is why it is
+kept online rather than deleted. Downloads and release notes are at
+<https://kvlsx.github.io/vertex-site/>.
 
-## How Vertex consumes this repo
+> **Security:** extensions are **data only** — signed JSON that describes a
+> capability the app already has. No executable code is fetched or run.
 
-Vertex fetches the registry index and then the individual extension manifests via
-raw GitHub URLs (no authentication needed, this repo is public):
+## How older builds consume this repo
+
+Vertex fetches the registry index and the individual manifests via raw GitHub
+URLs, without authentication:
 
 - Registry index:
   `https://raw.githubusercontent.com/kvlsx/vertex-extensions/main/registry.json`
 - A manifest, e.g.:
-  `https://raw.githubusercontent.com/kvlsx/vertex-extensions/main/extensions/productivity-pack/manifest.json`
+  `https://raw.githubusercontent.com/kvlsx/vertex-extensions/main/extensions/ublock-origin/manifest.json`
 
-Flow:
-1. Download `registry.json` → list of available extensions.
-2. Show them to the user (name, description, version).
-3. On install, download the extension's `manifest`.
-4. Merge its `services[]` into the user's Vertex service list.
+Every file comes with a detached Ed25519 signature next to it (`registry.json.sig`,
+`manifest.json.sig`). The app checks it against the public key compiled into it
+(also in [`keys/public.pem`](keys/public.pem)) and rejects anything that does not
+verify.
 
 ## Registry format (`registry.json`)
 
 ```json
 {
   "schemaVersion": 1,
-  "updated": "2026-07-01",
+  "name": "Vertex Extensions Registry",
+  "updated": "2026-09-23",
   "extensions": [
     {
-      "id": "productivity-pack",
-      "name": "Productivity Pack",
-      "version": "1.0.0",
+      "id": "ublock-origin",
+      "name": "uBlock Origin",
+      "version": "1.2.0",
       "description": "...",
-      "author": "kvls",
-      "type": "service-pack",
-      "manifest": "extensions/productivity-pack/manifest.json"
+      "author": "...",
+      "type": "adblocker",
+      "manifest": "extensions/ublock-origin/manifest.json",
+      "icon": "https://raw.githubusercontent.com/kvlsx/vertex-extensions/main/icons/ublock-origin.svg"
     }
   ]
 }
@@ -46,45 +51,26 @@ Flow:
 
 ## Plugin types
 
-Plugins are universal, data-only manifests. The app provides a capability per
-`type`; no executable code is fetched from this repo.
+The manifest schema ([`schema/manifest.schema.json`](schema/manifest.schema.json))
+knows three types. There is no fourth: nothing downloaded can execute.
 
-- **`service-pack`** — adds web services to the hub (see below).
-- **`adblocker`** — activates the app's built-in content-blocker capability using
-  the filter list URLs from the manifest. The blocker engine ships with the app
-  but stays idle until such a plugin is installed and enabled (nothing is
-  preloaded). Example: [`extensions/ublock-origin/manifest.json`](extensions/ublock-origin/manifest.json).
-
-## Manifest format (`service-pack`)
-
-```json
-{
-  "id": "productivity-pack",
-  "name": "Productivity Pack",
-  "version": "1.0.0",
-  "description": "...",
-  "author": "kvls",
-  "type": "service-pack",
-  "services": [
-    { "type": "clickup", "name": "ClickUp", "url": "https://app.clickup.com", "icon": "🟣", "color": "#7b68ee" }
-  ]
-}
-```
-
-Field reference is defined in [`schema/manifest.schema.json`](schema/manifest.schema.json).
-A service's icon is normally resolved automatically from its favicon by Vertex; the
-`icon` (emoji) and `color` are fallbacks.
-
-## Contributing an extension
-
-1. Create `extensions/<your-id>/manifest.json` following the schema.
-2. Add an entry to `registry.json`.
-3. Open a pull request.
+- **`adblocker`** — activates the app's built-in content blocker with the filter
+  list URLs from the manifest. Examples: [`ublock-origin`](extensions/ublock-origin/manifest.json),
+  [`idcac`](extensions/idcac/manifest.json).
+- **`proxy`** — routes all or selected services through an HTTP or SOCKS5 proxy
+  the user configures. Example: [`foxyproxy`](extensions/foxyproxy/manifest.json).
+- **`service-pack`** — adds web services to the hub. Since Vertex 0.0.88
+  services live in the app's own catalog and the registry carries no service
+  packs; the type stays readable so packs installed earlier keep working and
+  can still be removed.
 
 ## Repository layout
 
 ```
-registry.json                     # index of all extensions
+registry.json(.sig)               # index of the extensions, signed
 schema/manifest.schema.json       # JSON Schema for manifests
-extensions/<id>/manifest.json     # one folder per extension
+extensions/<id>/manifest.json     # one folder per extension, each with a .sig
+icons/                            # extension icons referenced by the registry
+keys/public.pem                   # public half of the signing key
+tools/validate.js                 # checks signatures, ids and paths
 ```
